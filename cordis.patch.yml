@@ -1,0 +1,15 @@
+- insert:
+    - id: feishu-notify
+      name: '@local/dsh-feishu-notify'
+      config:
+        # 哪些事件要推：done=回合结束 / error=出错 / permission=等授权 / question=等回答
+        triggers:
+          done: true
+          error: true
+          permission: true
+          question: true
+        # 「只在你看不到时推」的近似：回合短于这个秒数就不推。
+        # 你在终端盯着的时候大多是几秒钟的小回合，长回合才值得掏手机。
+        minTurnSeconds: 20
+        # 每会话最短推送间隔，防止 idle 抖动造成重复卡片
+        throttleSeconds: 3

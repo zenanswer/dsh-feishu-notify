@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Feishu notifications",
+    "description": "Send a Feishu card when a turn finishes, errors, or waits for approval or an answer. Credentials come from FEISHU_APP_ID / FEISHU_APP_SECRET / FEISHU_NOTIFY_MOBILE."
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "飞书远程通知",
+    "description": "回合结束、出错、等待授权或等待回答时，往飞书推一张卡片。凭据读 FEISHU_APP_ID / FEISHU_APP_SECRET / FEISHU_NOTIFY_MOBILE。"
+  }
+}
